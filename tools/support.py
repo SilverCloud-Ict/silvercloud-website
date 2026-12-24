@@ -65,7 +65,7 @@ def build(page, icon):
 </div></section>
 <section class="section mist"><div class="container grid-3">
   <div class="card">{icon('helpdesk')}<h2 style="font-size:24px">Heeft u support vragen?</h2><p>Ons supportteam staat voor u klaar!</p>
-    <p>Mail: <a href="mailto:helpdesk@silvercloudcomputing.nl" style="overflow-wrap:anywhere">helpdesk@silvercloudcomputing.nl</a><br>Bel: <a href="tel:+31882560058">088 256 00 58</a></p></div>
+    <p>Mail: <a href="mailto:helpdesk@silvercloud.nl" style="overflow-wrap:anywhere">helpdesk@silvercloud.nl</a><br>Bel: <a href="tel:+31882560058">088 256 00 58</a></p></div>
   <div class="card">{icon('werkplek')}<h2 style="font-size:24px">TeamViewer</h2><p>Een tool om bij supportvragen de computer te delen. (Alleen op verzoek van de SilverCloud Computing helpdesk)</p>
     <p style="margin-top:auto"><a class="btn btn-primary" href="https://get.teamviewer.com/q4t4yt6" target="_blank" rel="noopener">Download TeamViewer</a></p></div>
   <div class="card">{icon('bel')}<h2 style="font-size:24px">Actuele storingen</h2><p>{'Er is op dit moment een storing.' if ACTUEEL else 'Op dit moment zijn er geen actuele storingen.'}</p>
