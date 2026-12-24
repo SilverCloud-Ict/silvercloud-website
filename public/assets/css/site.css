@@ -368,3 +368,14 @@ a.card.download .btn-link { margin-top: auto; }
 .hero-visual a.hero-blok:hover rect, .hero-visual a.hero-blok:focus rect { filter: brightness(1.12); }
 .hero-visual a.hero-blok:focus { outline: none; }
 .hero-visual a.hero-blok:focus-visible rect { stroke: #ed6a3c; stroke-width: 3; }
+
+/* v0.6: support, storingen, vacatures; menu met acht items klapt eerder in */
+.storing summary small { display: block; font: 400 14px/1.5 var(--font-sans); color: var(--ink-muted); margin-top: 2px; }
+.storing ul { color: var(--ink-muted); margin: var(--space-3) 0 0; padding-left: 1.2em; }
+@media (min-width: 1121px) and (max-width: 1240px) { .nav { gap: var(--space-4); } .menu { gap: 0; } .menu a { padding: 8px 9px; font-size: 15px; } }
+@media (max-width: 1120px) {
+  .menu-toggle { display: inline-block; }
+  .menu { display: none; position: absolute; top: 76px; left: 0; right: 0; background: #fff; flex-direction: column; align-items: stretch; padding: var(--space-4) 24px var(--space-6); border-bottom: 1px solid var(--line); box-shadow: var(--shadow-card); }
+  .menu.open { display: flex; }
+  .menu .btn { margin: var(--space-2) 0 0; justify-content: center; }
+}

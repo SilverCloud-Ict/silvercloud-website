@@ -1,4 +1,4 @@
-# SilverCloud website (v0.5)
+# SilverCloud website (v0.6)
 
 Statische website (HTML en CSS, geen build-stap nodig) op basis van het huisstijlvoorstel *SilverCloud huisstijl* en het document *SilverCloud_Zorg_Websiteconcept_compleet.docx*.
 
@@ -15,6 +15,9 @@ Statische website (HTML en CSS, geen build-stap nodig) op basis van het huisstij
 | Hulpmiddelenbeheer (AssetGuard) | `public/zorg/assetguard/index.html` |
 | Kennis & cases (Argos, ZGEM, downloads) | `public/kennis/index.html` |
 | Over ons & werkwijze | `public/over-ons/index.html` |
+| Support | `public/support/index.html` |
+| Actuele storingen | `public/support/actuele-storingen/index.html` |
+| Vacatures | `public/vacatures/index.html` |
 | Contact | `public/contact/index.html` |
 
 Stijl staat in `public/assets/css/site.css`. Logo's en afbeeldingen staan in `public/assets/img/`, pdf-downloads in `public/assets/downloads/`.
@@ -52,6 +55,10 @@ Sitemap en `robots.txt` verwijzen al naar https://www.silvercloud.nl/.
 - Algemene voorwaarden. (Privacyverklaring, cookiebeleid en toegankelijkheidsverklaring staan erop sinds v0.5.)
 - **AVG:** de lettertypes komen nu van Google Fonts. Host ze vóór livegang zelf in `public/assets/fonts/`.
 - Toestemming van Argos en ZGEM voor het gebruik van hun namen en citaten op de site (de citaten komen uit de eigen klantcase en blog).
+
+## Wijzigingen in v0.6
+
+- **Support** (met **Actuele storingen**) en **Vacatures** toegevoegd, met de inhoud van silvercloudcomputing.nl. Storing melden of vacature wijzigen: `tools/support.py`, daarna `python3 tools/build.py`.
 
 ## Wijzigingen in v0.5
 

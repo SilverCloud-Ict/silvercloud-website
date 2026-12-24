@@ -118,8 +118,10 @@ REDIRECTS = {
     # oude silvercloudzorgiot.nl-adressen
     'nieuws-blog': 'blog/', 'kennisbank': 'kennis/', 'assetguard': 'zorg/assetguard/', 'realtime-lokalisatie': 'zorg/lokalisatie-leefcirkels/',
     'realtime-lokalisatie-oud-back-up': 'zorg/lokalisatie-leefcirkels/', 'cloud-based-iot-monitoring': 'zorg/lokalisatie-leefcirkels/',
-    'intelligente-netwerken': 'zorg/netwerkregie/', 'support': 'contact/', '10-voordelen-realtime-lokalisatie': 'kennis/',
+    'intelligente-netwerken': 'zorg/netwerkregie/', '10-voordelen-realtime-lokalisatie': 'kennis/',
     'slimme-vergaderkamers': 'kennis/', 'iso-9001-27001-nen-7510': 'over-ons/', 'netwerkregie': 'zorg/netwerkregie/', 'caredesk': 'zorg/caredesk/',
+    # oude silvercloudcomputing.nl-adressen
+    'actuele-storingen': 'support/actuele-storingen/', 'vacature-administratief-logistiek-medewerker': 'vacatures/administratief-logistiek-medewerker/',
     'privacybeleid': 'privacyverklaring/', 'cookiebeleid-eu': 'cookiebeleid/',
 }
 
@@ -223,7 +225,7 @@ var h=location.hash.slice(1);if(h){{var c=document.querySelector('.chip[data-cat
 
     # sitemap
     paths = ['', 'computing/', 'zorg/', 'zorg/netwerkregie/', 'zorg/caredesk/', 'zorg/zorgtechnologie/', 'zorg/lokalisatie-leefcirkels/', 'zorg/medewerkersveiligheid/', 'zorg/assetguard/',
-             'kennis/', 'blog/', 'partners/', 'over-ons/', 'contact/', 'kwaliteit-informatiebeveiliging/', 'privacyverklaring/', 'cookiebeleid/', 'toegankelijkheidsverklaring/'] + [f'blog/{p["slug"]}/' for p in POSTS]
+             'kennis/', 'blog/', 'partners/', 'support/', 'support/actuele-storingen/', 'vacatures/', 'vacatures/administratief-logistiek-medewerker/', 'over-ons/', 'contact/', 'kwaliteit-informatiebeveiliging/', 'privacyverklaring/', 'cookiebeleid/', 'toegankelijkheidsverklaring/'] + [f'blog/{p["slug"]}/' for p in POSTS]
     base = 'https://www.silvercloud.nl/'
     open(os.path.join(out, 'sitemap.xml'), 'w', encoding='utf-8').write(
         '<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">' +

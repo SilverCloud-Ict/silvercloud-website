@@ -36,10 +36,14 @@ def page(path, title, desc, body, label='', nav='', sub=None):
     r = '../' * depth
     zorg = label == 'zorg'
     logo = f'<img src="{r}assets/img/silvercloud-logo-kleur.svg" alt="SilverCloud">'
-    items = [('', 'Home', 'home'), ('computing/', 'Computing', 'computing'), ('zorg/', 'Zorg', 'zorg'), ('kennis/', 'Kennis &amp; cases', 'kennis'), ('blog/', 'Blog', 'blog'), ('over-ons/', 'Over ons', 'over')]
+    items = [('', 'Home', 'home'), ('computing/', 'Computing', 'computing'), ('zorg/', 'Zorg', 'zorg'), ('kennis/', 'Kennis &amp; cases', 'kennis'), ('blog/', 'Blog', 'blog'), ('support/', 'Support', 'support'), ('vacatures/', 'Vacatures', 'vacatures'), ('over-ons/', 'Over ons', 'over')]
     menu = ''.join(f'<li><a href="{r}{h}"{" aria-current=\"page\"" if k == nav else ""}>{t}</a></li>' for h, t, k in items)
     subnav = ''
-    if sub:
+    if sub in ('support', 'storingen'):
+        subnav = '<nav class="sub-nav" aria-label="Support"><div class="container"><ul>' + ''.join(
+            f'<li><a href="{r}{h}"{" aria-current=" + chr(34) + "page" + chr(34) if k == sub else ""}>{t}</a></li>'
+            for h, t, k in [('support/', 'Support', 'support'), ('support/actuele-storingen/', 'Actuele storingen', 'storingen')]) + '</ul></div></nav>'
+    elif sub:
         subs = [('zorg/', 'Overzicht', 'zorg', ''), ('zorg/netwerkregie/', 'Netwerkregie', 'netwerkregie', ''), ('zorg/caredesk/', 'CareDesk', 'caredesk', ''), ('zorg/zorgtechnologie/', 'Zorgtechnologie', 'zorgtech', ''),
                 ('zorg/lokalisatie-leefcirkels/', 'Lokalisatie & Leefcirkels', 'lokalisatie', 'child child-first'), ('zorg/medewerkersveiligheid/', 'Medewerkersveiligheid', 'veiligheid', 'child'), ('zorg/assetguard/', 'Hulpmiddelenbeheer', 'assetguard', 'child')]
         kids = ('lokalisatie', 'veiligheid', 'assetguard')
@@ -78,9 +82,9 @@ def page(path, title, desc, body, label='', nav='', sub=None):
         <p>Eén partner, twee expertises: betrouwbare IT voor het mkb en technologie die werkt voor de zorg.</p>
         <div class="footer-certs"><a href="{r}{extra.CERT_URLS[0][2]}">NEN 7510</a><a href="{r}{extra.CERT_URLS[1][2]}">ISO 27001</a><a href="{r}{extra.CERT_URLS[2][2]}">ISO 9001</a></div>
       </div>
-      <div><h4>Computing</h4><ul><li><a href="{r}computing/#werkplek">Moderne werkplek</a></li><li><a href="{r}computing/#netwerken">Veilig netwerk</a></li><li><a href="{r}computing/#applicaties">Toegang tot applicaties</a></li><li><a href="{r}computing/#helpdesk">Servicedesk</a></li></ul></div>
+      <div><h4>Computing</h4><ul><li><a href="{r}computing/#werkplek">Moderne werkplek</a></li><li><a href="{r}computing/#netwerken">Veilig netwerk</a></li><li><a href="{r}computing/#applicaties">Toegang tot applicaties</a></li><li><a href="{r}computing/#helpdesk">Servicedesk</a></li><li><a href="{r}support/">Support</a></li><li><a href="{r}support/actuele-storingen/">Actuele storingen</a></li></ul></div>
       <div><h4>Zorg</h4><ul><li><a href="{r}zorg/netwerkregie/">Netwerkregie</a></li><li><a href="{r}zorg/caredesk/">CareDesk</a></li><li><a href="{r}zorg/zorgtechnologie/">Zorgtechnologie</a></li><li><a href="{r}zorg/lokalisatie-leefcirkels/">Lokalisatie &amp; Leefcirkels</a></li><li><a href="{r}zorg/medewerkersveiligheid/">Medewerkersveiligheid</a></li><li><a href="{r}zorg/assetguard/">Hulpmiddelenbeheer (AssetGuard)</a></li></ul></div>
-      <div><h4>SilverCloud</h4><ul><li><a href="{r}over-ons/">Over ons &amp; werkwijze</a></li><li><a href="{r}kennis/">Kennis &amp; cases</a></li><li><a href="{r}blog/">Blog</a></li><li><a href="{r}partners/">Partners</a></li><li><a href="{r}afspraak/">Plan een afspraak</a></li><li><a href="{r}contact/">Contact</a></li><li><a href="{r}kwaliteit-informatiebeveiliging/">Kwaliteit &amp; certificering</a></li></ul></div>
+      <div><h4>SilverCloud</h4><ul><li><a href="{r}over-ons/">Over ons &amp; werkwijze</a></li><li><a href="{r}kennis/">Kennis &amp; cases</a></li><li><a href="{r}blog/">Blog</a></li><li><a href="{r}partners/">Partners</a></li><li><a href="{r}vacatures/">Vacatures</a></li><li><a href="{r}afspraak/">Plan een afspraak</a></li><li><a href="{r}contact/">Contact</a></li><li><a href="{r}kwaliteit-informatiebeveiliging/">Kwaliteit &amp; certificering</a></li></ul></div>
     </div>
     <div class="footer-bottom"><span>© 2026 SilverCloud</span><span>Ohmstraat 18-A, 3861 NB Nijkerk · <a href="tel:+31882560050">088 256 00 50</a> · <a href="mailto:info@silvercloud.nl">info@silvercloud.nl</a></span><span><a href="{r}privacyverklaring/">Privacyverklaring</a> · <a href="{r}cookiebeleid/">Cookiebeleid</a> · <a href="{r}toegankelijkheidsverklaring/">Toegankelijkheid</a></span></div>
   </div>
@@ -1196,6 +1200,8 @@ page('contact', 'Contact – SilverCloud', 'Neem contact op met SilverCloud voor
   </form>
 </div></section>
 ''', nav='')
+import support
+support.build(page, icon)
 extra.build(page, cta, OUT)
 extra.afspraak_page(page)
 import juridisch
