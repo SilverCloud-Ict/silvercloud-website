@@ -25,13 +25,13 @@ Open `public/index.html` in de browser. Alle links zijn relatief, dus dat werkt 
 
 ## Publiceren (GitHub Pages)
 
-Elke wijziging op `main` wordt automatisch gepubliceerd via `.github/workflows/pages.yml` (build- en deploy-job). Tijdelijk adres: https://petersminia.github.io/silvercloud-website/
+Elke wijziging op `main` wordt automatisch gepubliceerd via `.github/workflows/pages.yml` (build- en deploy-job). De site staat live op https://www.silvercloud.nl/. Repository: https://github.com/SilverCloud-Ict/silvercloud-website
 
-### Overstappen naar www.silvercloud.nl
+### Domeininstellingen (www.silvercloud.nl)
 
-1. GitHub: **Settings → Pages → Custom domain**: `www.silvercloud.nl`, Save. (Een CNAME-bestand is niet nodig bij publiceren via een workflow.)
+1. GitHub: **Settings → Pages → Custom domain**: `www.silvercloud.nl`, Save. (Deze instelling bepaalt het domein; de CNAME-bestanden in de repository hebben geen effect bij publiceren via een workflow.)
 2. DNS bij de domeinbeheerder:
-   - `www` CNAME → `petersminia.github.io`
+   - `www` CNAME → `silvercloud-ict.github.io`
    - `@` A-records → `185.199.108.153`, `185.199.109.153`, `185.199.110.153`, `185.199.111.153`
    - Oude A/CNAME-records voor `@` en `www` verwijderen. MX-records (e-mail) niet aanraken.
 3. Na de DNS-wijziging: **Enforce HTTPS** aanvinken in Settings → Pages.
