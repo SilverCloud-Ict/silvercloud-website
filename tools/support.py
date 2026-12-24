@@ -9,9 +9,6 @@ ACTUEEL = []
 
 XELION = ['Op dit moment is er een storing gaande bij met als gevolg dat de dienst Zakelijke telefonie – Xelion niet naar behoren werkt.',
           'Onze engineers zijn in gesprek met de leverancier om het probleem te onderzoeken.']
-TRUNKS = ['Op dit moment kampt onze leverancier van de trunks met een storing. Deze storing heeft betrekking op de (Xelion) telefonie.',
-          'De Xelionservers zijn actief, maar de achterliggende trunks zijn onbereikbaar.']
-
 OPGELOST = [
  ('Storing Xelion zakelijk telefonie; gevolg er waren geen externe gesprekken mogelijk', '30-09-2026', XELION + [
   'Starttijd storing: 14:34',
@@ -19,61 +16,9 @@ OPGELOST = [
   'Statusupdate 6:12: De glasvezelstoring is nog niet verholpen. Daarom heeft de trunkprovider gekozen om de server te restoren naar een andere server. De database was om 6:00u vanochtend succesvol gerestored. Aansluitend dienen er nog een aantal stappen genomen te worden om de configuratie aan te passen. Verwachting is nog een downtime van 2 a 3 uur.',
   'Statusupdate 9:19: De servers zijn aan het SIP-cluster toegevoegd, maar er worden nog netwerkproblemen ervaren. Er is een back-up gemaakt van de netwerk configuratie gemaakt van de SIP-server, waarmee de wijzigingen kunnen worden aangebracht. Zodra het netwerkissue is opgelost, zullen de diensten weer beschikbaar worden.',
   'Statusupdate 10:19: Er is nog geen formele afmelding vanuit de trunkprovider, maar wij zien weer dat de trunks beschikbaar is. Doordat het nog niet is afgemeld, kunnen we niet met zekerheid aangeven dat de dienst stabiel is.']),
- ('Storing Xelion zakelijk telefonie; gevolg er waren geen externe gesprekken mogelijk', '20-02-2024', XELION + [
-  'Starttijd storing: 08:15u',
-  'Statusupdate 08:51: De trunkprovider geeft aan de er sprake is van IP-blokkade, waardoor de telefonie-trunks zich niet kunnen registreren.',
-  'Statusupdate 08:54: Trunkaccounts melden zich weer aan. Getest en probleem is verholpen.',
-  'Statusupdate 08:56: Helaas is de IP-reeks wederom geblokkeerd. Er is wederom contact met de trunkprovider.',
-  'Statusupdate 09:24: Laatste half uur werkte de dienst al wel weer naar behoren, maar in de portalen leek het zich nog niet goed te registreren. Ondertussen is dit in de portalen ook opgelost. Storing is hierbij afgerond.']),
- ('Storing Xelion zakelijke telefonie; gevolg gesprekken niet altijd mogelijk', '12-12-2024', XELION + [
-  'Omdat wij zelf ook gebruik maken van deze trunkprovider, zijn wij momenteel telefonisch niet bereikbaar.',
-  'Starttijd storing: 11:15u',
-  'Statusupdate 11:51: Het is een gegeven dat niet alle gesprekken niet werken. Daarnaast constateren wij ook dat mobiel naar mobiel (dus buiten het VoIP platform) ook in sommige gevallen problemen geeft. Hierdoor vermoeden wij dat het probleem zich buiten het platform bevind. Uiteraard zijn wij nog aan het onderzoeken.',
-  'Statusupdate 12:08: Een centraal datacenter in Nederland is instabiel. Daar komt veel verkeer samen. Hierdoor zijn de gesprekken niet stabiel. Gespreksverkeer is ondertussen omgeleid door de trunkprovider. Op dit moment zijn we in gesprek met de andere leveranciers of zij ook het verkeer kunnen omleiden.',
-  'Statusupdate 12:21: Getest en door diverse klanten bevestigd gekregen dat alle diensten weer naar behoren werken.',
-  'Statusupdate 15:08: Helaas zijn er weer diverse verstoringen geconstateerd in de gesprekken. Wij zijn opnieuw in gesprek met de betreffende leveranciers.',
-  'Statusupdate 15:38: Er was sprake van een korte netwerkonderbreking op AM3 / Equinix in één van de datacenters in Amsterdam. Het verkeer is middels via een back-up route geleidt. De netwerkonderbrekingen blijkt een voortvloeisel te zijn van een kabelbreuk waar aan gewerkt wordt.']),
- ('Storing trunkprovider; gevolg spraak kan wegvallen', '09-02-2024', [
-  'Op dit moment is er een storing gaande bij onze trunkprovider met als gevolg dat de dienst Zakelijke telefonie – Xelion niet naar behoren werkt.',
-  'Gevolg is met name dat er gesprekken zijn waarbij er niet altijd beide kanten spraak is. Bij een volgend gesprek kan dit wel weer het geval zijn.',
-  'Leverancier is op de hoogte en heeft te kennen gegeven dat zij werken aan een oplossing.',
-  'De storing heeft landelijk invloed voor iedereen die gebruik maakt van betreffende trunkprovider.',
-  'Omdat wij zelf ook gebruik maken van deze trunkprovider, zijn wij momenteel telefonisch niet bereikbaar.',
-  'Starttijd storing: 11:25u']),
- ('Storing trunkprovider; gevolg geen telefonie', '18-11-2023', [
-  'Op dit moment is er een storing gaande bij onze trunkprovider met als gevolg dat het niet mogelijk is om gebruik te maken van de dienst Zakelijke telefonie – Xelion.',
-  'Leverancier is op de hoogte en heeft te kennen gegeven dat zij werken aan een oplossing. Het storing lijkt voor te komen uit een knooppunt in Amsterdam dat niet naar behoren werkt. Omdat wij zelf ook gebruik maken van deze trunkprovider, zijn wij momenteel telefonisch niet bereikbaar.',
-  'Starttijd storing: 10:49u']),
- ('Storing webversie Outlook en Teams', '06-06-2023', [
-  'Op dit moment is er een storing gaande bij Microsoft met als gevolg dat het niet mogelijk is om gebruik te maken van de webversie van Outlook en Teams.',
-  'Indien u een lokale Outlook op uw pc hebt geïnstalleerd, kunt u deze wel gebruiken.',
-  'Microsoft is op de hoogte en heeft te kennen gegeven dat zij werken aan een oplossing.',
-  'Starttijd storing: 10:08u', 'Gevolgen storing Teams:',
-  '- Users may have difficulties scheduling meetings and/or live events', '- Users may have trouble loading people profile cards',
-  '- Users may have issues loading file lists', '- Users may not be able to create new teams & channels', '- Users may not be able to install apps',
-  '- Users may have trouble issuing searches', '- Users may see delays in admin policy changes taking effect',
-  '- Users might see errors when using messaging extensions', '- Users may not see up to date Presence information',
-  '- Teams Graph APIs may be impacted', '- Assignments tab in Teams may not load', '- Teams Admin Center functionalities may not perform as expected']),
- ('Storing trunkprovider; gevolg geen telefonie', '13-05-2023', [
-  'Op dit moment is er een storing gaande bij onze trunkprovider met als gevolg dat het niet mogelijk is om gebruik te maken van de dienst Zakelijke telefonie – Xelion.',
-  'Leverancier is op de hoogte en heeft te kennen gegeven dat zij werken aan een oplossing.',
-  'Omdat wij zelf ook gebruik maken van deze trunkprovider, zijn wij momenteel telefonisch niet bereikbaar.',
-  'Starttijd storing: 18:28u', 'Eindtijd storing: 19:42u',
-  'Oplossing: Glasvezelkabel waar het trunkverkeer over heen ging was defect. Trunkverkeer omgezet naar een back-up route. In de nacht is vervolgens de glasvezelkabel gerepareerd en is het verkeer weer teruggeschakeld naar de gewone route.']),
- ('Storing inkomende e-mail', '29-09-2022', [
-  'Op dit moment is er een storing gaande met de inkomende e-mail. Hierdoor komt de inkomende e-mail vertraagd binnen.',
-  'De reden hiervan is dat het spamfilter de e-mails niet doorlaat.',
-  'Onze engineers zijn in gesprek met de leverancier en zorgen dat de e-mails handmatig worden doorgezet.',
-  'Starttijd storing: 8:07u', 'Eindtijd storing: 13:12u',
-  'Oplossing: De Scan Engine werkte niet meer na een update waardoor de mail niet doorliep. Update uitgevoerd door softwareleverancier. Probleem is hiermee verholpen.']),
- ('Storing trunks (Xelion-telefonie)', '06-09-2022', TRUNKS + [
-  'De leverancier is een onderzoek gestart en hebben tot op heden geconstateerd dat het datacentrum in Amsterdam het verkeer niet doorlaat.',
-  'De leverancier tracht dit zo spoedig mogelijk op te lossen.', 'Starttijd storing: 08:33u', 'Eindtijd storing: 09:01']),
- ('Storing trunks (Xelion-telefonie)', '07-03-2022', TRUNKS + [
-  'De leverancier is een onderzoek gestart en trachten dit zo spoedig mogelijk op te lossen.', 'Starttijd storing: 15:44u', 'Eindtijd storing: 16:15u']),
- ('Storing trunks (Xelion-telefonie)', '07-03-2022', TRUNKS + [
-  'De leverancier is een onderzoek gestart en trachten dit zo spoedig mogelijk op te lossen.', 'Starttijd storing: 10:10u', 'Eindtijd storing: 11:22u']),
 ]
+# Nieuwste storing bovenaan.
+OPGELOST.sort(key=lambda s: s[1].split('-')[::-1], reverse=True)
 LABELS = ('Statusupdate', 'Starttijd', 'Eindtijd', 'Oplossing', 'Gevolgen')
 
 
@@ -107,7 +52,7 @@ def _li(items):
 
 
 # ---- Vacatures -------------------------------------------------------------
-VAC = 'vacatures/administratief-logistiek-medewerker'
+VAC = 'vacatures/netwerk-engineer'
 
 
 def build(page, icon):
@@ -151,34 +96,38 @@ def build(page, icon):
   <p><a class="btn btn-primary" href="tel:+31882560050">Bel ons direct</a></p>
 </div></section>
 <section class="section mist"><div class="container narrow">
-  <div class="card"><span class="small muted">10 maart 2026</span><h2><a href="{r}{VAC}/" style="color:inherit;text-decoration:none">Administratief &amp; Logistiek Medewerker</a></h2>
-    <p>Ben jij een organisatorisch talent dat energie krijgt van structuur, klantcontact en logistiek? Bij SilverCloud zoeken wij een Administratief &amp; Logistiek Medewerker (voor 32 uur per week) die zorgt dat onze serviceprocessen soepel verlopen.</p>
+  <div class="card"><h2><a href="{r}{VAC}/" style="color:inherit;text-decoration:none">Netwerk Engineer</a></h2>
+    <p>Ben jij een Netwerk Engineer die graag wil werken aan verschillende en uitdagende netwerken? Heb jij de ambitie om je verder te ontwikkelen tot een ware netwerk-goeroe?</p>
     <a class="btn-link" href="{r}{VAC}/">Lees meer</a></div>
 </div></section>
 ''', nav='vacatures')
 
     r = '../../'
-    page(VAC, 'Vacature: Administratief &amp; Logistiek Medewerker – SilverCloud', 'SilverCloud zoekt een Administratief &amp; Logistiek Medewerker voor 32 uur per week.', f'''
+    page(VAC, 'Vacature: Netwerk Engineer – SilverCloud', 'SilverCloud zoekt een Netwerk Engineer met passie voor netwerken en security.', f'''
 <section class="hero" style="padding-bottom:0"><div class="container narrow">
   <p class="small"><a href="{r}vacatures/">← Alle vacatures</a></p>
-  <h1 style="margin:16px 0">Vacature: Administratief &amp; Logistiek Medewerker</h1>
-  <div class="tags-row"><span class="badge">32 uur per week</span><span class="badge">Geplaatst op 10 maart 2026</span></div>
+  <h1 style="margin:16px 0">Vacature: Netwerk Engineer</h1>
+  <div class="tags-row"><span class="badge">Vast dienstverband</span><span class="badge">HBO werk- en denkniveau</span></div>
 </div></section>
 <section class="section"><div class="container narrow prose">
-  <p><strong>Ben jij een organisatorisch talent dat energie krijgt van structuur, klantcontact en logistiek?</strong></p>
-  <p>Bij SilverCloud zoeken wij een Administratief &amp; Logistiek Medewerker (voor 32 uur per week) die zorgt dat onze serviceprocessen soepel verlopen. In deze rol ben jij een belangrijke schakel tussen onze klanten, engineers en leveranciers. Jij zorgt ervoor dat serviceverzoeken goed worden geregistreerd, opgevolgd en dat onze logistieke processen perfect georganiseerd zijn.</p>
-  <h2>Over SilverCloud</h2>
-  <p>SilverCloud is de ICT-partner voor het MKB en de zorg. Wij helpen organisaties met het ontwerpen, beheren en optimaliseren van moderne IT-omgevingen. Onze dienstverlening richt zich op moderne werkplekken, veilige en betrouwbare netwerken, professionele helpdesk support en innovatieve realtime lokalisatie-oplossingen voor de zorg.</p>
-  <h2>Wat ga je doen?</h2>
-  <p>In deze rol ben jij verantwoordelijk voor zowel administratieve als logistieke werkzaamheden binnen onze organisatie. Je werkzaamheden bestaan onder andere uit:</p>
-  {_li(['Het aannemen van servicecalls en serviceverzoeken van klanten.', 'Het registreren en administreren van meldingen en producten.', 'Het doorzetten en plannen van werkzaamheden voor onze engineers.', 'Het bewaken van de voortgang van serviceverzoeken en terugkoppeling naar klanten.', 'Het coördineren van logistieke processen binnen de organisatie.', 'Het ontvangen en verwerken van leveringen van leveranciers.', 'Het voorbereiden en versturen van apparatuur naar klanten.', 'Het beheren van voorraden en het ondersteunen bij bestellingen.', 'Het inboeken van inkoopfacturen.', 'Het onderhouden van CRM-gegevens.'])}
-  <h2>Wie ben jij?</h2>
-  {_li(['Goede administratieve en organisatorische vaardigheden.', 'Je werkt nauwkeurig en gestructureerd.', 'Je bent communicatief sterk en klantgericht.', 'Affiniteit met logistiek, planning en administratie.', 'Je kunt goed schakelen tussen verschillende werkzaamheden.', 'Basiskennis van IT of technische omgevingen is een pré.', 'Een afgeronde MBO-opleiding, bij voorkeur in administratie, logistiek of een vergelijkbare richting.'])}
-  <h2>Wat bieden wij?</h2>
-  {_li(['<strong>Aantrekkelijke arbeidsvoorwaarden:</strong> een marktconform salaris, afhankelijk van ervaring.', '<strong>Secundaire voordelen:</strong> 25 vakantiedagen, een goede pensioenregeling, laptop van de zaak, gezamenlijke lunch en volop ruimte voor persoonlijke ontwikkeling.', '<strong>Een afwisselende functie met ruimte voor groei:</strong> eigenaarschap, verantwoordelijkheid en persoonlijke ontwikkeling zijn kernwoorden voor de functie.', '<strong>Een fijne werksfeer die bestaat uit vrijheid en waardering:</strong> bij SilverCloud word je gezien als persoon, niet als nummer. We bieden veel vrijheid en stemmen samen het ideale arbeidsvoorwaardenpakket af.'])}
-  <p style="margin-top:1.4em">Bij SilverCloud werken we aan de toekomst van technologie voor MKB en de Zorg. Ben jij er klaar voor om samen met ons die toekomst vorm te geven? Solliciteer nu en maak deel uit van ons enthousiaste en gedreven team!</p>
+  <p><strong>Ben jij een Netwerk Engineer die graag wil werken aan verschillende en uitdagende netwerken?</strong> Heb jij de ambitie om je verder te ontwikkelen tot een ware netwerk-goeroe? Ben je daarnaast zelfstandig, communicatief vaardig, flexibel en heb je een passie voor netwerken en de daarbij behorende security-eisen? Vind je IoT-oplossingen zoals track-and-trace en cloud-based IoT monitoring interessant? Dan zoeken wij jou!</p>
+  <h2>De organisatie</h2>
+  <p>SilverCloud is een bedrijf in de bloei van haar leven. SilverCloud bestaat uit SilverCloud Computing, die zich richt op het MKB en uit SilverCloud Zorg, die zich specifiek richt op de zorg. De twee slogans die we daarbij hanteren zijn: “Large enough to serve you, small enough to know you” en “Van werken met technologie in de zorg naar technologie die werkt voor de zorg”. Onze cultuur is open, ontspannen en we geloven in ‘samen sterk’. Daardoor is er ook alle ruimte om je eigen inbreng mee te nemen.</p>
+  <h2>De functie</h2>
+  <p>Als Netwerk Engineer bij deze organisatie werk je zelfstandig zowel op kantoor als op locatie bij klanten. Je helpt bij het ontwerpen, beheren en verbeteren van netwerken. Daarnaast geef je adviezen en ben je een sparringpartner voor het uitwerken van complexe vraagstukken. Je werkt in technisch uitdagende ICT-omgevingen met apparatuur en oplossingen van merken zoals Fortinet, Blyott en Docksters.</p>
+  <p>Een greep van de werkzaamheden in deze functie zijn:</p>
+  {_li(['Configureren en installeren van beveiligde netwerkoplossingen, zowel bedraad als wifi.', 'Realiseren van Real Time Lokalisatie oplossingen.', 'Adviseren van klanten over netwerk en IoT oplossingen.', 'Deelnemen aan uiteenlopende projecten en verbeterprojecten.', 'Coördineren van de uitrol van grotere netwerken en oplossingen.', 'Verhelpen en voorkomen van storingen in de gehele netwerkomgeving.', 'OnSite bezoeken van (grotere) klanten.', 'Analyseren van netwerkrapportages.', 'Configureren en realiseren van IoT-oplossingen bij diverse klanten.'])}
+  <h2>Gevraagd profiel</h2>
+  <p>Om in aanmerking te kunnen komen voor de bovenstaande functie zijn de volgende punten van belang:</p>
+  {_li(['Je beschikt over aantoonbare kennis en ervaring van netwerkbeheer.', 'Je beschikt over een zeer goede en uitgebreide kennis van routing, switching, wireless, firewalls en security-oplossingen.', 'Je beschikt over goede presentatie skills en bent vaardig in het afgeven van technische adviezen.', 'Je bent bekend met diverse netwerk protocollen en hebt bij voorkeur kennis van Fortinet apparatuur.'])}
+  <h3>Overige eisen aan deze functie</h3>
+  {_li(['Je beschikt over HBO werk- en denkniveau.', 'Je hebt een zelfstandige en proactieve werkhouding en hebt minimaal 2 jaar aantoonbare werkervaring in een soortgelijke functie.', 'Je bent communicatief sterk en bent tevens een échte teamplayer.'])}
+  <h2>Arbeidsvoorwaarden</h2>
+  <p>De arbeidsvoorwaarden zijn hier erg goed. Een marktconform salaris (afhankelijk van ervaring), aangevuld met prima secundaire arbeidsvoorwaarden zoals ruimte voor een lease-auto, 25 vakantiedagen, pensioenregeling, laptop en smartphone, vrijdagmiddagborrel, gezamenlijk lunchen en veel ruimte voor persoonlijke ontwikkeling! Binnen onze organisatie word je niet gezien als nummer en bieden we enorm veel vrijheid en in samenspraak veel mogelijkheden omtrent jouw perfecte arbeidsvoorwaardenpakket!</p>
+  <h2>Dienstverband</h2>
+  <p>Vast</p>
   <h2>Interesse?</h2>
-  <p>Klinkt dit als de uitdaging waar je naar op zoek bent? Solliciteer dan nu en help ons team om de administratie op rolletjes te laten lopen! Je kan je motivatie sturen naar <a href="mailto:hr@silvercloud.nl">hr@silvercloud.nl</a>.</p>
-  <p><a class="btn btn-primary" href="mailto:hr@silvercloud.nl?subject=Sollicitatie%20Administratief%20%26%20Logistiek%20Medewerker">Solliciteer per e-mail</a></p>
+  <p>Ben je enthousiast geworden of heb je nog vragen? Neem dan contact met ons op via <a href="mailto:hr@silvercloud.nl">hr@silvercloud.nl</a>.</p>
+  <p><a class="btn btn-primary" href="mailto:hr@silvercloud.nl?subject=Sollicitatie%20Netwerk%20Engineer">Solliciteer per e-mail</a></p>
 </div></section>
 ''', nav='vacatures')
