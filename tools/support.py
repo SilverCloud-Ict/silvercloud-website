@@ -57,16 +57,16 @@ VAC = 'vacatures/netwerk-engineer'
 
 def build(page, icon):
     r = '../'
-    page('support', 'Support – SilverCloud', 'Support van SilverCloud Computing: mail of bel onze helpdesk, bekijk actuele storingen of download TeamViewer.', f'''
+    page('support', 'Support – SilverCloud', 'Support van SilverCloud: mail of bel onze helpdesk, bekijk actuele storingen of download TeamViewer.', f'''
 <section class="hero"><div class="container narrow">
-  <span class="badge">SilverCloud Computing</span>
+  <span class="badge">SilverCloud</span>
   <h1 class="display" style="margin:16px 0">Support</h1>
-  <p class="lead">SilverCloud Computing is een groot voorstander van transparantie. Alle informatie die SilverCloud Computing heeft over uw IT-omgeving is toegankelijk voor u. Niet middels een reguliere per definitie achterhaalde rapportageformulier. Wij doen dit door u online toegang te verlenen tot het online SilverCloud Computing portaal voor het bekijken van uw specifieke omgeving.</p>
+  <p class="lead">SilverCloud is een groot voorstander van transparantie. Alle informatie die SilverCloud heeft over uw IT-omgeving is toegankelijk voor u. Niet middels een reguliere per definitie achterhaalde rapportageformulier. Wij doen dit door u online toegang te verlenen tot het online SilverCloud portaal voor het bekijken van uw specifieke omgeving.</p>
 </div></section>
 <section class="section mist"><div class="container grid-3">
   <div class="card">{icon('helpdesk')}<h2 style="font-size:24px">Heeft u support vragen?</h2><p>Ons supportteam staat voor u klaar!</p>
     <p>Mail: <a href="mailto:helpdesk@silvercloud.nl" style="overflow-wrap:anywhere">helpdesk@silvercloud.nl</a><br>Bel: <a href="tel:+31882560058">088 256 00 58</a></p></div>
-  <div class="card">{icon('werkplek')}<h2 style="font-size:24px">TeamViewer</h2><p>Een tool om bij supportvragen de computer te delen. (Alleen op verzoek van de SilverCloud Computing helpdesk)</p>
+  <div class="card">{icon('werkplek')}<h2 style="font-size:24px">TeamViewer</h2><p>Een tool om bij supportvragen de computer te delen. (Alleen op verzoek van de SilverCloud helpdesk)</p>
     <p style="margin-top:auto"><a class="btn btn-primary" href="https://get.teamviewer.com/q4t4yt6" target="_blank" rel="noopener">Download TeamViewer</a></p></div>
   <div class="card">{icon('bel')}<h2 style="font-size:24px">Actuele storingen</h2><p>{'Er is op dit moment een storing.' if ACTUEEL else 'Op dit moment zijn er geen actuele storingen.'}</p>
     <a class="btn-link" href="{r}support/actuele-storingen/">Bekijk het storingsoverzicht</a></div>
@@ -75,7 +75,7 @@ def build(page, icon):
 
     r = '../../'
     nu = ''.join(_storing(s, True) for s in ACTUEEL) if ACTUEEL else '<p class="lead" style="margin:0">Op dit moment zijn er geen actuele storingen.</p>'
-    page('support/actuele-storingen', 'Actuele storingen – SilverCloud', 'Overzicht van actuele en opgeloste storingen bij SilverCloud Computing.', f'''
+    page('support/actuele-storingen', 'Actuele storingen – SilverCloud', 'Overzicht van actuele en opgeloste storingen bij SilverCloud.', f'''
 <section class="hero"><div class="container narrow">
   <span class="badge">Support</span>
   <h1 class="display" style="margin:16px 0">Actuele storingen</h1>
